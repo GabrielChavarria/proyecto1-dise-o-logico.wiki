@@ -40,7 +40,8 @@
 | 11                         | 1  | 0  | 1  | 1  |
 | 10                         | 1  | 1  | 0  | 1  |
 
-A0 = 
+> **A0 = CinAin'+ CinBin + ADin'+ Din(BinAin)'+(BinDin)'+ Ain(BinCin)'**
+
 > ### SEGMENTO B0
 > ### SEGMENTO C0
 > ### SEGMENTO D0
