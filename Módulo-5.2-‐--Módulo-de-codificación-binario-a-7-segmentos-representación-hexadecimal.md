@@ -26,12 +26,27 @@
 | F   | 1   | 1   | 1   | 1   | 1  | 0  | 0  | 0  | 1  | 1  | 1  | F             |
 
 
-## Tabla de Minitérmino de cada segmento:
+## Tabla de Mintérmino de cada segmento:
+<img src="https://github.com/GabrielChavarria/proyecto1-dise-o-logico/blob/389b985b783b0c0cda906c391f93c720e68e03e6/imagenes/TablaMinterm7SEG.png" width="710">
 
 ## Simplificación – Mapas de Karnaugh:
-> ### SEGMENTO
-> ### SEGMENTO
-> ### SEGMENTO
+> ### SEGMENTO A0
+| Mapa K Segmento            | A0 |    |    |    |
+|----------------------------|----|----|----|----|
+|                            |    |    |    |    |
+|          CinDin/<br>AinBin | 00 | 01 | 11 | 10 |
+| 00                         | 1  | 0  | 1  | 1  |
+| 01                         | 0  | 1  | 1  | 1  |
+| 11                         | 1  | 0  | 1  | 1  |
+| 10                         | 1  | 1  | 0  | 1  |
+
+A0 = 
+> ### SEGMENTO B0
+> ### SEGMENTO C0
+> ### SEGMENTO D0
+> ### SEGMENTO E0
+> ### SEGMENTO F0
+> ### SEGMENTO G0
 
 ## Simplificación – Propiedades del álgebra Booleana:
 ## Circuito lógico del codificador binario a 7 segmentos:
