@@ -95,7 +95,7 @@
 | 11                         | 1  | 0  | 1  | 1  |
 | 10                         | 1  | 1  | 1  | 1  |
 
-> **F0 = Cin'Din' + AinBin' + AC + A'BC' + A'BD'**
+> **F0 = Cin'Din' + AinBin' + AinCin + Ain'BinCin' + Ain'BinDin'**
 
 > ### SEGMENTO G0
 | Mapa K Segmento            | G0 |    |    |    |
@@ -106,7 +106,7 @@
 | 11                         | 0  | 1  | 1  | 1  |
 | 10                         | 1  | 1  | 1  | 1  |
 
-> **G0 = AB' + CD' + AD + A'BC' + A'B'C**
+> **G0 = AinBin' + CinDin' + AinDin + Ain'BinCin' + Ain'Bin'Cin**
 
 ## Simplificación – Propiedades del álgebra Booleana:
 ## Circuito lógico del codificador binario a 7 segmentos:
