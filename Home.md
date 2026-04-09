@@ -1,4 +1,6 @@
-## Descripción del subsistema receptor
+# Receptor con algoritmo Hamming
+---
+### Descripción del subsistema receptor
 El receptor desarrollado está compuesto por tres módulos principales:
 
 - 'detector_error'S
