@@ -21,3 +21,4 @@ Por esta razón, aunque la entrada del receptor es de 7 bits, la salida final ú
 * [[7.3 Módulo de despliegue de palabra corregida en formato binario en luces LED]]
 * [[7.4 Módulo de despliegue de palabra corregida en display de 7 segmentos]]
 * [[7.5 Selector]]
+* [[7.6 Modulo Top]]
