@@ -23,4 +23,4 @@ Por esta razón, aunque la entrada del receptor es de 7 bits, la salida final ú
 * [[7.5 Selector]]
 * [[7.6 Modulo Top]]
 * [[7.7 Diagrama de Bloques]]
-* [[7.6 Modulo Top]]
+* [[7.8 Problemas encontrados y soluciones aplicadas]]
