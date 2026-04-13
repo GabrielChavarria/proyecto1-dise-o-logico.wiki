@@ -16,7 +16,7 @@ En el código Hamming (7,4), la palabra transmitida está compuesta por:
 Por esta razón, aunque la entrada del receptor es de 7 bits, la salida final útil corresponde a 4 bits, ya que esos representan el mensaje original recuperado.
 
 ### Explicación de los módulos implementados
-* [[7.1. Módulo detector error sobre la palabra recibida]]
+* [[7.1. Módulo detector de error sobre palabra recibida]]
 * [[7.2. Módulo de corrección de error sobre la palabra recibida]]
 * [[7.3 Módulo de despliegue de palabra corregida en formato binario en luces LED]]
 * [[7.4 Módulo de despliegue de palabra corregida en display de 7 segmentos]]
